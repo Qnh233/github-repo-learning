@@ -1,0 +1,20 @@
+{
+  "name": "github-repo-learning",
+  "version": "1.0.0",
+  "description": "GitHub 开源代码仓库学习课程规划 Skill",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "github",
+    "learning",
+    "course",
+    "openclaw-skill"
+  ],
+  "author": "OpenClaw Community",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
